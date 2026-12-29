@@ -1,0 +1,33 @@
+# Python i środowiska
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Dane uwierzytelniające i lokalne
+.env
+*.session
+*.session-journal
+state.json
+settings.json
+*.db
+*.db-shm
+*.db-wal
+*.log
+
+# Dane użytkownika
+exports/
+downloads/
+media/
+*.part
+*.tmp
+
+# Budowanie i system
+build/
+dist/
+*.spec
+.DS_Store
+Thumbs.db
